@@ -1,0 +1,102 @@
+2025-08-29 13:50:47,171 file.manager INFO 2.0.2
+2025-08-29 13:50:47,172 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 13:50:47,172 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-08-29 13:50:47,172 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 13:50:47,172 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-08-29 13:50:47,172 file.manager INFO   All right reserved.
+2025-08-29 13:50:47,172 file.manager INFO Manager starting.
+2025-08-29 13:50:47,172 file.manager INFO Starting local logging.
+2025-08-29 13:50:47,182 file.manager.namingmanager INFO NameServer connection succeeded: corba/localhost
+2025-08-29 13:50:51,266 file.ManagerServant INFO Master manager not found
+2025-08-29 13:50:51,269 file.LocalServiceAdmin INFO All the local services are enabled.
+2025-08-29 13:50:51,297 file.manager INFO Component type conf file: DataIn.conf loaded.
+2025-08-29 13:50:51,298 file.ec_base INFO setRate(1000000.000000) done
+2025-08-29 13:50:51,299 file.ec_base INFO setRate(1000.000000) done
+2025-08-29 13:50:51,300 file.rtobject INFO 1 execution context was created.
+2025-08-29 13:50:51,303 file.rtobject INFO Initial active configuration set is default.
+2025-08-29 13:51:05,412 file.ManagerServant INFO Master manager not found
+2025-08-29 13:51:15,521 file.ManagerServant INFO Master manager not found
+2025-08-29 13:51:25,521 file.ManagerServant INFO Master manager not found
+2025-08-29 13:51:35,538 file.ManagerServant INFO Master manager not found
+2025-08-29 13:51:45,630 file.ManagerServant INFO Master manager not found
+2025-08-29 13:51:55,686 file.ManagerServant INFO Master manager not found
+2025-08-29 13:52:05,637 file.ManagerServant INFO Master manager not found
+2025-08-29 13:52:15,743 file.ManagerServant INFO Master manager not found
+2025-08-29 13:52:25,773 file.ManagerServant INFO Master manager not found
+2025-08-29 13:52:35,860 file.ManagerServant INFO Master manager not found
+2025-08-29 13:52:45,852 file.ManagerServant INFO Master manager not found
+2025-08-29 13:52:55,953 file.ManagerServant INFO Master manager not found
+2025-08-29 13:53:05,973 file.ManagerServant INFO Master manager not found
+2025-08-29 13:53:16,074 file.ManagerServant INFO Master manager not found
+2025-08-29 13:53:26,103 file.ManagerServant INFO Master manager not found
+2025-08-29 13:53:36,086 file.ManagerServant INFO Master manager not found
+2025-08-29 13:53:46,112 file.ManagerServant INFO Master manager not found
+2025-08-29 13:53:56,138 file.ManagerServant INFO Master manager not found
+2025-08-29 13:54:06,197 file.ManagerServant INFO Master manager not found
+2025-08-29 13:54:16,269 file.ManagerServant INFO Master manager not found
+2025-08-29 13:54:26,253 file.ManagerServant INFO Master manager not found
+2025-08-29 13:54:36,330 file.ManagerServant INFO Master manager not found
+2025-08-29 13:54:46,430 file.ManagerServant INFO Master manager not found
+2025-08-29 13:54:56,518 file.ManagerServant INFO Master manager not found
+2025-08-29 13:55:06,619 file.ManagerServant INFO Master manager not found
+2025-08-29 13:55:16,659 file.ManagerServant INFO Master manager not found
+2025-08-29 13:55:26,698 file.ManagerServant INFO Master manager not found
+2025-08-29 13:55:36,699 file.ManagerServant INFO Master manager not found
+2025-08-29 13:55:46,783 file.ManagerServant INFO Master manager not found
+2025-08-29 13:55:56,872 file.ManagerServant INFO Master manager not found
+2025-08-29 13:56:06,856 file.ManagerServant INFO Master manager not found
+2025-08-29 13:56:16,939 file.ManagerServant INFO Master manager not found
+2025-08-29 13:56:26,998 file.ManagerServant INFO Master manager not found
+2025-08-29 13:56:37,065 file.ManagerServant INFO Master manager not found
+2025-08-29 13:56:47,114 file.ManagerServant INFO Master manager not found
+2025-08-29 13:56:57,103 file.ManagerServant INFO Master manager not found
+2025-08-29 13:57:07,187 file.ManagerServant INFO Master manager not found
+2025-08-29 13:57:17,279 file.ManagerServant INFO Master manager not found
+2025-08-29 13:57:27,287 file.ManagerServant INFO Master manager not found
+2025-08-29 13:57:37,390 file.ManagerServant INFO Master manager not found
+2025-08-29 13:57:47,428 file.ManagerServant INFO Master manager not found
+2025-08-29 13:57:57,505 file.ManagerServant INFO Master manager not found
+2025-08-29 13:58:07,622 file.ManagerServant INFO Master manager not found
+2025-08-29 13:58:17,598 file.ManagerServant INFO Master manager not found
+2025-08-29 13:58:27,680 file.ManagerServant INFO Master manager not found
+2025-08-29 13:58:37,778 file.ManagerServant INFO Master manager not found
+2025-08-29 13:58:47,818 file.ManagerServant INFO Master manager not found
+2025-08-29 13:58:57,820 file.ManagerServant INFO Master manager not found
+2025-08-29 13:59:07,901 file.ManagerServant INFO Master manager not found
+2025-08-29 13:59:17,932 file.ManagerServant INFO Master manager not found
+2025-08-29 13:59:27,990 file.ManagerServant INFO Master manager not found
+2025-08-29 13:59:37,985 file.ManagerServant INFO Master manager not found
+2025-08-29 13:59:48,088 file.ManagerServant INFO Master manager not found
+2025-08-29 13:59:58,113 file.ManagerServant INFO Master manager not found
+2025-08-29 14:00:08,076 file.ManagerServant INFO Master manager not found
+2025-08-29 14:00:18,092 file.ManagerServant INFO Master manager not found
+2025-08-29 14:00:28,189 file.ManagerServant INFO Master manager not found
+2025-08-29 14:00:38,230 file.ManagerServant INFO Master manager not found
+2025-08-29 14:00:48,292 file.ManagerServant INFO Master manager not found
+2025-08-29 14:00:58,320 file.ManagerServant INFO Master manager not found
+2025-08-29 14:01:08,299 file.ManagerServant INFO Master manager not found
+2025-08-29 14:01:18,384 file.ManagerServant INFO Master manager not found
+2025-08-29 14:01:28,508 file.ManagerServant INFO Master manager not found
+2025-08-29 14:01:38,605 file.ManagerServant INFO Master manager not found
+2025-08-29 14:01:48,629 file.ManagerServant INFO Master manager not found
+2025-08-29 14:01:58,643 file.ManagerServant INFO Master manager not found
+2025-08-29 14:02:08,639 file.ManagerServant INFO Master manager not found
+2025-08-29 14:02:18,654 file.ManagerServant INFO Master manager not found
+2025-08-29 14:02:28,750 file.ManagerServant INFO Master manager not found
+2025-08-29 14:02:38,762 file.ManagerServant INFO Master manager not found
+2025-08-29 14:02:48,837 file.ManagerServant INFO Master manager not found
+2025-08-29 14:02:58,950 file.ManagerServant INFO Master manager not found
+2025-08-29 14:03:09,018 file.ManagerServant INFO Master manager not found
+2025-08-29 14:03:19,059 file.ManagerServant INFO Master manager not found
+2025-08-29 14:03:29,036 file.ManagerServant INFO Master manager not found
+2025-08-29 14:03:39,107 file.ManagerServant INFO Master manager not found
+2025-08-29 14:03:49,121 file.ManagerServant INFO Master manager not found
+2025-08-29 14:03:59,132 file.ManagerServant INFO Master manager not found
+2025-08-29 14:04:09,273 file.ManagerServant INFO Master manager not found
+2025-08-29 14:04:19,352 file.ManagerServant INFO Master manager not found
+2025-08-29 14:04:29,437 file.ManagerServant INFO Master manager not found
+2025-08-29 14:04:39,518 file.ManagerServant INFO Master manager not found
+2025-08-29 14:04:49,595 file.ManagerServant INFO Master manager not found
+2025-08-29 14:04:59,651 file.ManagerServant INFO Master manager not found
+2025-08-29 14:05:09,659 file.ManagerServant INFO Master manager not found
+2025-08-29 14:05:19,777 file.ManagerServant INFO Master manager not found

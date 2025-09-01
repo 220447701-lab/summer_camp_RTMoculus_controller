@@ -1,0 +1,21 @@
+2025-08-29 02:42:35,217 file.manager INFO 2.0.2
+2025-08-29 02:42:35,217 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 02:42:35,218 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-08-29 02:42:35,218 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 02:42:35,218 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-08-29 02:42:35,218 file.manager INFO   All right reserved.
+2025-08-29 02:42:35,218 file.manager INFO Manager starting.
+2025-08-29 02:42:35,219 file.manager INFO Starting local logging.
+2025-08-29 02:42:35,232 file.manager.namingmanager INFO NameServer connection succeeded: corba/localhost
+2025-08-29 02:42:39,269 file.ManagerServant INFO Master manager not found
+2025-08-29 02:42:39,270 file.LocalServiceAdmin INFO All the local services are enabled.
+2025-08-29 02:42:39,280 file.manager INFO Component type conf file: DataIn.conf loaded.
+2025-08-29 02:42:39,283 file.ec_base INFO setRate(1000000.000000) done
+2025-08-29 02:42:39,284 file.ec_base INFO setRate(1000.000000) done
+2025-08-29 02:42:39,285 file.rtobject INFO 1 execution context was created.
+2025-08-29 02:42:39,291 file.rtobject INFO Initial active configuration set is default.
+2025-08-29 02:42:53,414 file.ManagerServant INFO Master manager not found
+2025-08-29 02:43:03,781 file.ManagerServant INFO Master manager not found
+2025-08-29 02:43:13,755 file.ManagerServant INFO Master manager not found
+2025-08-29 02:43:23,802 file.ManagerServant INFO Master manager not found
+2025-08-29 02:43:33,635 file.ManagerServant INFO Master manager not found

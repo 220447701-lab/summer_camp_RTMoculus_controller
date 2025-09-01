@@ -1,0 +1,24 @@
+2025-08-29 11:46:44,724 file.manager INFO 2.0.2
+2025-08-29 11:46:44,724 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 11:46:44,724 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-08-29 11:46:44,724 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 11:46:44,724 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-08-29 11:46:44,724 file.manager INFO   All right reserved.
+2025-08-29 11:46:44,724 file.manager INFO Manager starting.
+2025-08-29 11:46:44,724 file.manager INFO Starting local logging.
+2025-08-29 11:46:48,804 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 11:46:52,879 file.ManagerServant INFO Master manager not found
+2025-08-29 11:46:52,883 file.LocalServiceAdmin INFO All the local services are enabled.
+2025-08-29 11:46:52,896 file.manager INFO Component type conf file: DataIn.conf loaded.
+2025-08-29 11:46:52,904 file.ec_base INFO setRate(1000000.000000) done
+2025-08-29 11:46:52,905 file.ec_base INFO setRate(1000.000000) done
+2025-08-29 11:46:52,907 file.rtobject INFO 1 execution context was created.
+2025-08-29 11:46:52,918 file.rtobject INFO Initial active configuration set is default.
+2025-08-29 11:47:06,947 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 11:47:11,024 file.ManagerServant INFO Master manager not found
+2025-08-29 11:47:16,991 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 11:47:21,068 file.ManagerServant INFO Master manager not found
+2025-08-29 11:47:27,029 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 11:47:31,117 file.ManagerServant INFO Master manager not found
+2025-08-29 11:47:37,074 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 11:47:41,159 file.ManagerServant INFO Master manager not found

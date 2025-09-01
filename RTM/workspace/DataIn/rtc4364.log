@@ -1,0 +1,29 @@
+2025-08-29 02:40:06,763 file.manager INFO 2.0.2
+2025-08-29 02:40:06,763 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 02:40:06,763 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-08-29 02:40:06,764 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 02:40:06,764 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-08-29 02:40:06,764 file.manager INFO   All right reserved.
+2025-08-29 02:40:06,764 file.manager INFO Manager starting.
+2025-08-29 02:40:06,764 file.manager INFO Starting local logging.
+2025-08-29 02:40:06,786 file.manager.namingmanager INFO NameServer connection succeeded: corba/localhost
+2025-08-29 02:40:11,038 file.ManagerServant INFO Master manager not found
+2025-08-29 02:40:11,040 file.LocalServiceAdmin INFO All the local services are enabled.
+2025-08-29 02:40:11,052 file.manager INFO Component type conf file: DataIn.conf loaded.
+2025-08-29 02:40:11,057 file.ec_base INFO setRate(1000000.000000) done
+2025-08-29 02:40:11,057 file.ec_base INFO setRate(1000.000000) done
+2025-08-29 02:40:11,058 file.rtobject INFO 1 execution context was created.
+2025-08-29 02:40:11,066 file.rtobject INFO Initial active configuration set is default.
+2025-08-29 02:40:25,184 file.ManagerServant INFO Master manager not found
+2025-08-29 02:40:35,286 file.ManagerServant INFO Master manager not found
+2025-08-29 02:40:45,386 file.ManagerServant INFO Master manager not found
+2025-08-29 02:40:55,363 file.ManagerServant INFO Master manager not found
+2025-08-29 02:41:05,440 file.ManagerServant INFO Master manager not found
+2025-08-29 02:41:15,532 file.ManagerServant INFO Master manager not found
+2025-08-29 02:41:25,638 file.ManagerServant INFO Master manager not found
+2025-08-29 02:41:35,637 file.ManagerServant INFO Master manager not found
+2025-08-29 02:41:45,762 file.ManagerServant INFO Master manager not found
+2025-08-29 02:41:55,749 file.ManagerServant INFO Master manager not found
+2025-08-29 02:42:06,104 file.ManagerServant INFO Master manager not found
+2025-08-29 02:42:16,004 file.ManagerServant INFO Master manager not found
+2025-08-29 02:42:25,956 file.ManagerServant INFO Master manager not found

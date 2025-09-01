@@ -1,0 +1,114 @@
+2025-08-29 10:34:10,175 file.manager INFO 2.0.2
+2025-08-29 10:34:10,175 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 10:34:10,175 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-08-29 10:34:10,175 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 10:34:10,176 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-08-29 10:34:10,176 file.manager INFO   All right reserved.
+2025-08-29 10:34:10,176 file.manager INFO Manager starting.
+2025-08-29 10:34:10,176 file.manager INFO Starting local logging.
+2025-08-29 10:34:10,186 file.manager.namingmanager INFO NameServer connection succeeded: corba/localhost
+2025-08-29 10:34:14,280 file.ManagerServant INFO Master manager not found
+2025-08-29 10:34:14,285 file.LocalServiceAdmin INFO All the local services are enabled.
+2025-08-29 10:34:14,298 file.manager INFO Component type conf file: DataIn.conf loaded.
+2025-08-29 10:34:14,305 file.ec_base INFO setRate(1000000.000000) done
+2025-08-29 10:34:14,306 file.ec_base INFO setRate(1000.000000) done
+2025-08-29 10:34:14,308 file.rtobject INFO 1 execution context was created.
+2025-08-29 10:34:14,318 file.rtobject INFO Initial active configuration set is default.
+2025-08-29 10:34:28,523 file.ManagerServant INFO Master manager not found
+2025-08-29 10:34:38,574 file.ManagerServant INFO Master manager not found
+2025-08-29 10:34:48,615 file.ManagerServant INFO Master manager not found
+2025-08-29 10:34:58,592 file.ManagerServant INFO Master manager not found
+2025-08-29 10:35:02,374 file.SdoServiceAdmin WARNING No available SDO service in the factory: 
+2025-08-29 10:35:02,374 file.SdoServiceAdmin ERROR type  not exists.
+2025-08-29 10:35:08,717 file.ManagerServant INFO Master manager not found
+2025-08-29 10:35:18,736 file.ManagerServant INFO Master manager not found
+2025-08-29 10:35:28,862 file.ManagerServant INFO Master manager not found
+2025-08-29 10:35:38,869 file.ManagerServant INFO Master manager not found
+2025-08-29 10:35:48,866 file.ManagerServant INFO Master manager not found
+2025-08-29 10:35:58,895 file.ManagerServant INFO Master manager not found
+2025-08-29 10:36:08,935 file.ManagerServant INFO Master manager not found
+2025-08-29 10:36:18,984 file.ManagerServant INFO Master manager not found
+2025-08-29 10:36:29,006 file.ManagerServant INFO Master manager not found
+2025-08-29 10:36:39,110 file.ManagerServant INFO Master manager not found
+2025-08-29 10:36:49,381 file.ManagerServant INFO Master manager not found
+2025-08-29 10:36:59,410 file.ManagerServant INFO Master manager not found
+2025-08-29 10:37:09,508 file.ManagerServant INFO Master manager not found
+2025-08-29 10:37:19,577 file.ManagerServant INFO Master manager not found
+2025-08-29 10:37:29,605 file.ManagerServant INFO Master manager not found
+2025-08-29 10:37:39,631 file.ManagerServant INFO Master manager not found
+2025-08-29 10:37:49,725 file.ManagerServant INFO Master manager not found
+2025-08-29 10:37:59,763 file.ManagerServant INFO Master manager not found
+2025-08-29 10:38:09,978 file.ManagerServant INFO Master manager not found
+2025-08-29 10:38:20,007 file.ManagerServant INFO Master manager not found
+2025-08-29 10:38:29,979 file.ManagerServant INFO Master manager not found
+2025-08-29 10:38:39,982 file.ManagerServant INFO Master manager not found
+2025-08-29 10:38:50,079 file.ManagerServant INFO Master manager not found
+2025-08-29 10:39:00,087 file.ManagerServant INFO Master manager not found
+2025-08-29 10:39:10,119 file.ManagerServant INFO Master manager not found
+2025-08-29 10:39:20,221 file.ManagerServant INFO Master manager not found
+2025-08-29 10:39:30,208 file.ManagerServant INFO Master manager not found
+2025-08-29 10:39:40,316 file.ManagerServant INFO Master manager not found
+2025-08-29 10:39:50,378 file.ManagerServant INFO Master manager not found
+2025-08-29 10:40:00,396 file.ManagerServant INFO Master manager not found
+2025-08-29 10:40:10,444 file.ManagerServant INFO Master manager not found
+2025-08-29 10:40:20,766 file.ManagerServant INFO Master manager not found
+2025-08-29 10:40:30,585 file.ManagerServant INFO Master manager not found
+2025-08-29 10:40:40,626 file.ManagerServant INFO Master manager not found
+2025-08-29 10:40:50,698 file.ManagerServant INFO Master manager not found
+2025-08-29 10:41:00,712 file.ManagerServant INFO Master manager not found
+2025-08-29 10:41:10,730 file.ManagerServant INFO Master manager not found
+2025-08-29 10:41:20,747 file.ManagerServant INFO Master manager not found
+2025-08-29 10:41:30,741 file.ManagerServant INFO Master manager not found
+2025-08-29 10:41:40,746 file.ManagerServant INFO Master manager not found
+2025-08-29 10:41:50,777 file.ManagerServant INFO Master manager not found
+2025-08-29 10:42:00,846 file.ManagerServant INFO Master manager not found
+2025-08-29 10:42:10,948 file.ManagerServant INFO Master manager not found
+2025-08-29 10:42:20,954 file.ManagerServant INFO Master manager not found
+2025-08-29 10:42:30,953 file.ManagerServant INFO Master manager not found
+2025-08-29 10:42:40,998 file.ManagerServant INFO Master manager not found
+2025-08-29 10:42:51,046 file.ManagerServant INFO Master manager not found
+2025-08-29 10:43:01,074 file.ManagerServant INFO Master manager not found
+2025-08-29 10:43:11,079 file.ManagerServant INFO Master manager not found
+2025-08-29 10:43:21,092 file.ManagerServant INFO Master manager not found
+2025-08-29 10:43:31,171 file.ManagerServant INFO Master manager not found
+2025-08-29 10:43:41,183 file.ManagerServant INFO Master manager not found
+2025-08-29 10:43:51,279 file.ManagerServant INFO Master manager not found
+2025-08-29 10:44:01,391 file.ManagerServant INFO Master manager not found
+2025-08-29 10:44:11,405 file.ManagerServant INFO Master manager not found
+2025-08-29 10:44:21,470 file.ManagerServant INFO Master manager not found
+2025-08-29 10:44:31,541 file.ManagerServant INFO Master manager not found
+2025-08-29 10:44:41,616 file.ManagerServant INFO Master manager not found
+2025-08-29 10:44:51,646 file.ManagerServant INFO Master manager not found
+2025-08-29 10:45:01,652 file.ManagerServant INFO Master manager not found
+2025-08-29 10:45:11,734 file.ManagerServant INFO Master manager not found
+2025-08-29 10:45:21,874 file.ManagerServant INFO Master manager not found
+2025-08-29 10:45:31,920 file.ManagerServant INFO Master manager not found
+2025-08-29 10:45:41,932 file.ManagerServant INFO Master manager not found
+2025-08-29 10:45:52,093 file.ManagerServant INFO Master manager not found
+2025-08-29 10:46:01,982 file.ManagerServant INFO Master manager not found
+2025-08-29 10:46:11,997 file.ManagerServant INFO Master manager not found
+2025-08-29 10:46:22,116 file.ManagerServant INFO Master manager not found
+2025-08-29 10:46:32,138 file.ManagerServant INFO Master manager not found
+2025-08-29 10:46:42,156 file.ManagerServant INFO Master manager not found
+2025-08-29 10:46:52,207 file.ManagerServant INFO Master manager not found
+2025-08-29 10:47:02,233 file.ManagerServant INFO Master manager not found
+2025-08-29 10:47:12,260 file.ManagerServant INFO Master manager not found
+2025-08-29 10:47:22,292 file.ManagerServant INFO Master manager not found
+2025-08-29 10:47:32,354 file.ManagerServant INFO Master manager not found
+2025-08-29 10:47:42,428 file.ManagerServant INFO Master manager not found
+2025-08-29 10:47:52,533 file.ManagerServant INFO Master manager not found
+2025-08-29 10:48:02,625 file.ManagerServant INFO Master manager not found
+2025-08-29 10:48:12,694 file.ManagerServant INFO Master manager not found
+2025-08-29 10:48:22,786 file.ManagerServant INFO Master manager not found
+2025-08-29 10:48:32,846 file.ManagerServant INFO Master manager not found
+2025-08-29 10:48:42,903 file.ManagerServant INFO Master manager not found
+2025-08-29 10:48:44,042 file.manager.namingoncorba ERROR Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\site-packages\OpenRTM_aist\NamingManager.py", line 231, in unbindObject
+    self._cosnaming.unbind(name)
+  File "C:\Program Files\Python311\Lib\site-packages\OpenRTM_aist\CorbaNaming.py", line 604, in unbind
+    self._rootContext.unbind(name_)
+  File "C:\Program Files\Python311\Lib\site-packages\CosNaming_idl.py", line 242, in unbind
+    return self._obj.invoke("unbind", _0_CosNaming.NamingContext._d_unbind, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+CosNaming.NamingContext.NotFound: CosNaming.NamingContext.NotFound(why=missing_node, rest_of_name=[CosNaming.NameComponent(id='DataIn0', kind='rtc')])
+

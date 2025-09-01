@@ -1,0 +1,119 @@
+2025-08-29 09:02:47,556 file.manager INFO 2.0.2
+2025-08-29 09:02:47,557 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 09:02:47,557 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-08-29 09:02:47,557 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-08-29 09:02:47,557 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-08-29 09:02:47,557 file.manager INFO   All right reserved.
+2025-08-29 09:02:47,558 file.manager INFO Manager starting.
+2025-08-29 09:02:47,558 file.manager INFO Starting local logging.
+2025-08-29 09:02:51,651 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:02:55,720 file.ManagerServant INFO Master manager not found
+2025-08-29 09:02:55,723 file.LocalServiceAdmin INFO All the local services are enabled.
+2025-08-29 09:02:55,741 file.manager INFO Component type conf file: DataIn.conf loaded.
+2025-08-29 09:02:55,751 file.ec_base INFO setRate(1000000.000000) done
+2025-08-29 09:02:55,752 file.ec_base INFO setRate(1000.000000) done
+2025-08-29 09:02:55,754 file.rtobject INFO 1 execution context was created.
+2025-08-29 09:02:55,760 file.rtobject INFO Initial active configuration set is default.
+2025-08-29 09:03:09,903 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:03:13,976 file.ManagerServant INFO Master manager not found
+2025-08-29 09:03:19,973 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:03:24,049 file.ManagerServant INFO Master manager not found
+2025-08-29 09:03:29,981 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:03:34,049 file.ManagerServant INFO Master manager not found
+2025-08-29 09:03:40,411 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:03:45,014 file.ManagerServant INFO Master manager not found
+2025-08-29 09:03:50,788 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:03:55,459 file.ManagerServant INFO Master manager not found
+2025-08-29 09:04:01,160 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:04:06,166 file.ManagerServant INFO Master manager not found
+2025-08-29 09:04:11,063 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:04:15,789 file.ManagerServant INFO Master manager not found
+2025-08-29 09:04:21,362 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:04:25,522 file.ManagerServant INFO Master manager not found
+2025-08-29 09:04:30,400 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:04:34,495 file.ManagerServant INFO Master manager not found
+2025-08-29 09:04:40,460 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:04:44,551 file.ManagerServant INFO Master manager not found
+2025-08-29 09:04:50,560 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:04:54,659 file.ManagerServant INFO Master manager not found
+2025-08-29 09:05:00,573 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:05:04,670 file.ManagerServant INFO Master manager not found
+2025-08-29 09:05:10,585 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:05:14,647 file.ManagerServant INFO Master manager not found
+2025-08-29 09:05:20,989 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:05:25,215 file.ManagerServant INFO Master manager not found
+2025-08-29 09:05:30,611 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:05:34,697 file.ManagerServant INFO Master manager not found
+2025-08-29 09:05:40,679 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:05:44,758 file.ManagerServant INFO Master manager not found
+2025-08-29 09:05:50,745 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:05:54,809 file.ManagerServant INFO Master manager not found
+2025-08-29 09:06:00,791 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:06:04,861 file.ManagerServant INFO Master manager not found
+2025-08-29 09:06:10,905 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:06:15,001 file.ManagerServant INFO Master manager not found
+2025-08-29 09:06:20,919 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:06:25,007 file.ManagerServant INFO Master manager not found
+2025-08-29 09:06:30,881 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:06:34,981 file.ManagerServant INFO Master manager not found
+2025-08-29 09:06:40,973 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:06:45,052 file.ManagerServant INFO Master manager not found
+2025-08-29 09:06:51,046 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:06:55,097 file.ManagerServant INFO Master manager not found
+2025-08-29 09:07:01,096 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:07:05,195 file.ManagerServant INFO Master manager not found
+2025-08-29 09:07:11,088 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:07:15,138 file.ManagerServant INFO Master manager not found
+2025-08-29 09:07:21,141 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:07:25,231 file.ManagerServant INFO Master manager not found
+2025-08-29 09:07:31,220 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:07:35,286 file.ManagerServant INFO Master manager not found
+2025-08-29 09:07:41,256 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:07:45,353 file.ManagerServant INFO Master manager not found
+2025-08-29 09:07:51,315 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:07:55,415 file.ManagerServant INFO Master manager not found
+2025-08-29 09:08:01,828 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:08:06,509 file.ManagerServant INFO Master manager not found
+2025-08-29 09:08:11,674 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:08:15,733 file.ManagerServant INFO Master manager not found
+2025-08-29 09:08:21,470 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:08:25,572 file.ManagerServant INFO Master manager not found
+2025-08-29 09:08:31,576 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:08:35,640 file.ManagerServant INFO Master manager not found
+2025-08-29 09:08:41,667 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:08:45,740 file.ManagerServant INFO Master manager not found
+2025-08-29 09:08:51,759 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:08:55,849 file.ManagerServant INFO Master manager not found
+2025-08-29 09:09:01,724 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:09:05,815 file.ManagerServant INFO Master manager not found
+2025-08-29 09:09:11,819 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:09:15,895 file.ManagerServant INFO Master manager not found
+2025-08-29 09:09:21,876 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:09:25,963 file.ManagerServant INFO Master manager not found
+2025-08-29 09:09:31,947 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:09:36,011 file.ManagerServant INFO Master manager not found
+2025-08-29 09:09:42,005 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:09:46,103 file.ManagerServant INFO Master manager not found
+2025-08-29 09:09:52,067 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:09:56,141 file.ManagerServant INFO Master manager not found
+2025-08-29 09:10:02,138 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:10:06,208 file.ManagerServant INFO Master manager not found
+2025-08-29 09:10:12,193 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:10:16,297 file.ManagerServant INFO Master manager not found
+2025-08-29 09:10:22,280 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:10:26,349 file.ManagerServant INFO Master manager not found
+2025-08-29 09:10:32,336 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:10:36,432 file.ManagerServant INFO Master manager not found
+2025-08-29 09:10:42,399 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:10:46,425 file.ManagerServant INFO Master manager not found
+2025-08-29 09:10:52,529 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:10:56,607 file.ManagerServant INFO Master manager not found
+2025-08-29 09:11:02,623 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:11:06,704 file.ManagerServant INFO Master manager not found
+2025-08-29 09:11:12,693 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:11:16,763 file.ManagerServant INFO Master manager not found
+2025-08-29 09:11:22,775 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:11:27,393 file.ManagerServant INFO Master manager not found
+2025-08-29 09:11:33,890 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
+2025-08-29 09:11:37,981 file.ManagerServant INFO Master manager not found
+2025-08-29 09:11:42,961 file.manager.namingmanager INFO NameServer connection failed: corba/localhost
