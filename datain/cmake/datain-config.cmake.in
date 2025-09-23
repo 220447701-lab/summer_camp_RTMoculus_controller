@@ -1,0 +1,54 @@
+# datain CMake config file
+#
+# This file sets the following variables:
+# datain_FOUND - Always TRUE.
+# datain_INCLUDE_DIRS - Directories containing the datain include files.
+# datain_IDL_DIRS - Directories containing the datain IDL files.
+# datain_LIBRARIES - Libraries needed to use datain.
+# datain_DEFINITIONS - Compiler flags for datain.
+# datain_VERSION - The version of datain found.
+# datain_VERSION_MAJOR - The major version of datain found.
+# datain_VERSION_MINOR - The minor version of datain found.
+# datain_VERSION_REVISION - The revision version of datain found.
+# datain_VERSION_CANDIDATE - The candidate version of datain found.
+
+message(STATUS "Found datain-@PROJECT_VERSION@")
+set(datain_FOUND TRUE)
+
+find_package(<dependency> REQUIRED)
+
+#set(datain_INCLUDE_DIRS
+#    "@CMAKE_INSTALL_PREFIX@/include/@PROJECT_NAME_LOWER@-@PROJECT_VERSION_MAJOR@"
+#    ${<dependency>_INCLUDE_DIRS}
+#    )
+#
+#set(datain_IDL_DIRS
+#    "@CMAKE_INSTALL_PREFIX@/include/@PROJECT_NAME_LOWER@-@PROJECT_VERSION_MAJOR@/idl")
+set(datain_INCLUDE_DIRS
+    "@CMAKE_INSTALL_PREFIX@/include/@CPACK_PACKAGE_FILE_NAME@"
+    ${<dependency>_INCLUDE_DIRS}
+    )
+set(datain_IDL_DIRS
+    "@CMAKE_INSTALL_PREFIX@/include/@CPACK_PACKAGE_FILE_NAME@/idl")
+
+
+if(WIN32)
+    set(datain_LIBRARIES
+        "@CMAKE_INSTALL_PREFIX@/@LIB_INSTALL_DIR@/@CMAKE_SHARED_LIBRARY_PREFIX@@PROJECT_NAME_LOWER@@CMAKE_STATIC_LIBRARY_SUFFIX@"
+        ${<dependency>_LIBRARIES}
+        )
+else(WIN32)
+    set(datain_LIBRARIES
+        "@CMAKE_INSTALL_PREFIX@/@LIB_INSTALL_DIR@/@CMAKE_SHARED_LIBRARY_PREFIX@@PROJECT_NAME_LOWER@@CMAKE_SHARED_LIBRARY_SUFFIX@"
+        ${<dependency>_LIBRARIES}
+        )
+endif(WIN32)
+
+set(datain_DEFINITIONS ${<dependency>_DEFINITIONS})
+
+set(datain_VERSION @PROJECT_VERSION@)
+set(datain_VERSION_MAJOR @PROJECT_VERSION_MAJOR@)
+set(datain_VERSION_MINOR @PROJECT_VERSION_MINOR@)
+set(datain_VERSION_REVISION @PROJECT_VERSION_REVISION@)
+set(datain_VERSION_CANDIDATE @PROJECT_VERSION_CANDIDATE@)
+

@@ -1,0 +1,11 @@
+2025-09-22 18:28:10,368 file.manager INFO 2.0.2
+2025-09-22 18:28:10,368 file.manager INFO Copyright (C) 2003-2024, Noriaki Ando and OpenRTM development team,
+2025-09-22 18:28:10,368 file.manager INFO   Intelligent Systems Research Institute, AIST,
+2025-09-22 18:28:10,369 file.manager INFO Copyright (C) 2024, Noriaki Ando and OpenRTM development team,
+2025-09-22 18:28:10,369 file.manager INFO   Industrial Cyber-Physical Research Center, AIST,
+2025-09-22 18:28:10,369 file.manager INFO   All right reserved.
+2025-09-22 18:28:10,369 file.manager INFO Manager starting.
+2025-09-22 18:28:10,369 file.manager INFO Starting local logging.
+2025-09-22 18:28:10,371 file.manager.namingmanager INFO NameServer connection succeeded: corba/localhost
+2025-09-22 18:28:10,376 file.ManagerServant INFO Master manager not found
+2025-09-22 18:28:10,377 file.LocalServiceAdmin INFO All the local services are enabled.
